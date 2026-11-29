@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="280" font-family="sans-serif" font-size="12">
+<defs>
+<pattern id="fill-min" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#c4c4c4"/></pattern>
+<pattern id="fill-max" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#a8d8f0"/><rect width="4" height="4" fill="#4b9fd5"/><rect x="4" y="4" width="4" height="4" fill="#4b9fd5"/></pattern>
+<pattern id="fill-opt_min_from" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e2a8dc"/><path d="M0 2 H8 M0 6 H8" stroke="#a0509a" stroke-width="1"/></pattern>
+<pattern id="fill-opt_max_from" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#bfe39a"/><path d="M2 0 V8 M6 0 V8" stroke="#6aa63a" stroke-width="1"/></pattern>
+</defs>
+<rect width="460" height="280" fill="white"/>
+<text x="230.0" y="22" text-anchor="middle" font-size="15">Join-order benchmark: end-to-end runtime per configuration</text>
+<line x1="80" x2="440" y1="230.0" y2="230.0" stroke="#ddd"/>
+<text x="72" y="234.0" text-anchor="end">0</text>
+<line x1="80" x2="440" y1="194.0" y2="194.0" stroke="#ddd"/>
+<text x="72" y="198.0" text-anchor="end">300</text>
+<line x1="80" x2="440" y1="158.0" y2="158.0" stroke="#ddd"/>
+<text x="72" y="162.0" text-anchor="end">600</text>
+<line x1="80" x2="440" y1="122.0" y2="122.0" stroke="#ddd"/>
+<text x="72" y="126.0" text-anchor="end">900</text>
+<line x1="80" x2="440" y1="86.0" y2="86.0" stroke="#ddd"/>
+<text x="72" y="90.0" text-anchor="end">1,200</text>
+<line x1="80" x2="440" y1="50.0" y2="50.0" stroke="#ddd"/>
+<text x="72" y="54.0" text-anchor="end">1,500</text>
+<text transform="translate(22 140.0) rotate(-90)" text-anchor="middle">Runtime, durationMs (ms)</text>
+<rect x="95.0" y="156.8" width="60.0" height="73.2" fill="url(#fill-min)"/>
+<line x1="125.0" x2="125.0" y1="157.4" y2="156.1" stroke="#222" stroke-width="1"/>
+<line x1="117.0" x2="133.0" y1="157.4" y2="157.4" stroke="#222" stroke-width="1"/>
+<line x1="117.0" x2="133.0" y1="156.1" y2="156.1" stroke="#222" stroke-width="1"/>
+<text x="125.0" y="134.1" text-anchor="middle" font-weight="bold">610 ms</text>
+<text x="125.0" y="148.1" text-anchor="middle" font-size="10" fill="#444">range 605–616</text>
+<text x="125.0" y="250" text-anchor="middle" font-weight="bold" font-size="11">min</text>
+<text x="125.0" y="266" text-anchor="middle" font-size="10">-j syntax</text>
+<rect x="185.0" y="75.3" width="60.0" height="154.7" fill="url(#fill-max)"/>
+<line x1="215.0" x2="215.0" y1="77.2" y2="72.9" stroke="#222" stroke-width="1"/>
+<line x1="207.0" x2="223.0" y1="77.2" y2="77.2" stroke="#222" stroke-width="1"/>
+<line x1="207.0" x2="223.0" y1="72.9" y2="72.9" stroke="#222" stroke-width="1"/>
+<text x="215.0" y="50.9" text-anchor="middle" font-weight="bold">1,289 ms</text>
+<text x="215.0" y="64.9" text-anchor="middle" font-size="10" fill="#444">range 1,273–1,309</text>
+<text x="215.0" y="250" text-anchor="middle" font-weight="bold" font-size="11">max</text>
+<text x="215.0" y="266" text-anchor="middle" font-size="10">-j syntax</text>
+<rect x="275.0" y="156.9" width="60.0" height="73.1" fill="url(#fill-opt_min_from)"/>
+<line x1="305.0" x2="305.0" y1="157.2" y2="156.3" stroke="#222" stroke-width="1"/>
+<line x1="297.0" x2="313.0" y1="157.2" y2="157.2" stroke="#222" stroke-width="1"/>
+<line x1="297.0" x2="313.0" y1="156.3" y2="156.3" stroke="#222" stroke-width="1"/>
+<text x="305.0" y="134.3" text-anchor="middle" font-weight="bold">609 ms</text>
+<text x="305.0" y="148.3" text-anchor="middle" font-size="10" fill="#444">range 607–614</text>
+<text x="305.0" y="250" text-anchor="middle" font-weight="bold" font-size="11">opt_min_from</text>
+<text x="305.0" y="266" text-anchor="middle" font-size="10">-j optimized</text>
+<rect x="365.0" y="155.5" width="60.0" height="74.5" fill="url(#fill-opt_max_from)"/>
+<line x1="395.0" x2="395.0" y1="155.7" y2="155.0" stroke="#222" stroke-width="1"/>
+<line x1="387.0" x2="403.0" y1="155.7" y2="155.7" stroke="#222" stroke-width="1"/>
+<line x1="387.0" x2="403.0" y1="155.0" y2="155.0" stroke="#222" stroke-width="1"/>
+<text x="395.0" y="133.0" text-anchor="middle" font-weight="bold">621 ms</text>
+<text x="395.0" y="147.0" text-anchor="middle" font-size="10" fill="#444">range 619–625</text>
+<text x="395.0" y="250" text-anchor="middle" font-weight="bold" font-size="11">opt_max_from</text>
+<text x="395.0" y="266" text-anchor="middle" font-size="10">-j optimized</text>
+<line x1="80" x2="440" y1="230" y2="230" stroke="#333"/>
+</svg>
